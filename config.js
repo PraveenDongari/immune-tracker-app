@@ -1,13 +1,13 @@
 // Firebase Configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyD5an8ZTF96nAYARIO3_QNytCKM5zsW1Pw",
-  authDomain: "immune-tracker-child.firebaseapp.com",
-  projectId: "immune-tracker-child",
-  storageBucket: "immune-tracker-child.appspot.com",
-  messagingSenderId: "417642973727",
-  appId: "1:417642973727:web:bcbb507523e9ac0dd4a32a",
-  measurementId: "G-XTWEKJ2NMQ",
-  databaseURL: "https://immune-tracker-child-default-rtdb.asia-southeast1.firebasedatabase.app/"
+  apiKey: "AIzaSyA4fAfOSF5XGNh5gwT9g3CU7AtuBnSh2uM",
+  authDomain: "immune-tracker-fb-change.firebaseapp.com",
+  databaseURL: "https://immune-tracker-fb-change-default-rtdb.firebaseio.com",
+  projectId: "immune-tracker-fb-change",
+  storageBucket: "immune-tracker-fb-change.firebasestorage.app",
+  messagingSenderId: "253390468329",
+  appId: "1:253390468329:web:589e05467a4535101b6c78",
+  measurementId: "G-NF6LK6R2WB"
 };
 
 // Initialize Firebase
